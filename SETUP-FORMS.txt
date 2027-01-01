@@ -1,0 +1,14 @@
+DEH WEBSITE — FORM SETUP (NETLIFY)
+
+These files are prepared for Netlify Forms, but they are NOT live or connected until you set up and deploy the site. Opening index.html on your computer or using the old Pollo preview link will not send submissions. Do not test using real applicant information before your privacy and security settings are ready.
+
+1. Extract the ZIP. Log in or create a Netlify account and deploy the contents of the DEH-website folder as a site.
+2. In the site's Forms area enable form detection, then redeploy the site. Netlify must detect both quote-request and job-application forms on deployment.
+3. In Forms > Submission notifications, set email notifications for each form to the appropriate inbox. The recipient may need to confirm, or be an active team member. You can also review submissions in the site's Forms tab.
+4. Review hosting costs, submission limits and security. The application form accepts PDF/DOC/DOCX uploads. Netlify allows a maximum total request size of 8 MB. Choose who may access applicant data, secure CV uploads, add a legally appropriate privacy policy, and define data retention/deletion before collecting applications. Netlify notes that uploaded files can be accessible by their direct links; review its file upload and sensitive data guidance, and use appropriate protection for personal information.
+5. From the deployed website, send a test quote and a test application using dummy data and a test PDF. Confirm each appears in the right Forms tab, check notification emails and the CV link, then delete your test submissions.
+6. Once both tests pass, remove the setup-required notices from index.html and jobs.html, and redeploy.
+
+Docs: https://docs.netlify.com/manage/forms/setup/
+https://docs.netlify.com/manage/forms/notifications/
+https://docs.netlify.com/manage/forms/submissions/
